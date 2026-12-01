@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Password Strength Checker</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Password Strength Checker</h1>
+
+        <p class="subtitle">
+            Check your password security instantly.
+        </p>
+
+        <div class="input-box">
+
+            <label for="password">Enter Your Password</label>
+
+            <div class="password-field">
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter your password"
+                    maxlength="256"
+                    autocomplete="new-password"
+                >
+
+                <button type="button" id="togglePassword">
+                    Show
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="strength-section">
+
+            <div class="strength-info">
+
+                <span>Password Strength</span>
+
+                <span id="strengthText">
+                    Not Checked
+                </span>
+
+            </div>
+
+            <div class="progress-background">
+
+                <div id="strengthBar"></div>
+
+            </div>
+
+        </div>
+
+        <div class="requirements">
+
+            <h3>Password Requirements</h3>
+
+            <p id="length">○ At least 12 characters</p>
+
+            <p id="uppercase">○ Uppercase letter (A-Z)</p>
+
+            <p id="lowercase">○ Lowercase letter (a-z)</p>
+
+            <p id="number">○ Number (0-9)</p>
+
+            <p id="special">○ Special character (@#$%)</p>
+
+        </div>
+
+        <div class="suggestions">
+
+            <h3>Suggestions</h3>
+
+            <ul id="suggestionList">
+                <li>Enter a password to begin.</li>
+            </ul>
+
+        </div>
+
+        <button class="clear-btn" id="clearButton">
+            Clear Password
+        </button>
+
+        <p class="notice">
+            Your password is checked without being saved.
+        </p>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}">
+    </script>
+
+</body>
+
+</html>
